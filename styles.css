@@ -134,3 +134,11 @@ body:not(.home-page) .case-facts dt{color:#DDAD8A}
 .home-page .intro h1.is-typing::after{content:"";display:inline-block;width:.025em;height:.72em;margin-left:.04em;background:currentColor;vertical-align:-.04em;animation:typing-caret .8s steps(1,end) infinite}
 @keyframes typing-caret{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.home-page.has-reveal .reveal-item{opacity:1;translate:none;transition:none}.home-page .intro-portrait{translate:none}.home-page .portrait-frame img{transform:none}}
+
+/* Text-led project list; case covers are intentionally omitted. */
+.home-page .project{grid-template-columns:60px minmax(0,1fr);gap:32px;padding:38px 0 58px}
+.home-page .project-main,.home-page .project:nth-child(even) .project-main{grid-column:2;grid-row:1;align-self:start}
+.home-page .project-index,.home-page .project:nth-child(even) .project-index{grid-column:1;grid-row:1}
+.home-page .project h3{max-width:870px}
+.home-page .project-main>p:not(.project-context){max-width:760px}
+@media(max-width:720px){.home-page .project{grid-template-columns:42px minmax(0,1fr);gap:12px;padding:30px 0 50px}}
