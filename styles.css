@@ -142,3 +142,4 @@ body:not(.home-page) .case-facts dt{color:#DDAD8A}
 .home-page .project h3{max-width:870px}
 .home-page .project-main>p:not(.project-context){max-width:760px}
 @media(max-width:720px){.home-page .project{grid-template-columns:42px minmax(0,1fr);gap:12px;padding:30px 0 50px}}
+.site-header,body:not(.home-page) .site-header{border-bottom:0}
