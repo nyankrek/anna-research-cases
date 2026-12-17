@@ -143,6 +143,9 @@ body:not(.home-page) .case-facts dt{color:#DDAD8A}
 .home-page .project-main>p:not(.project-context){max-width:760px}
 @media(max-width:720px){.home-page .project{grid-template-columns:42px minmax(0,1fr);gap:12px;padding:30px 0 50px}}
 .site-header,body:not(.home-page) .site-header{border-bottom:0}
+.site-header{position:sticky;top:0;z-index:100;width:100%;max-width:none;margin:0;padding-inline:max(40px,calc((100vw - 1240px)/2));background:var(--paper)}
+html{scroll-padding-top:80px}
+@media(max-width:720px){.site-header{padding-inline:20px}html{scroll-padding-top:72px}}
 
 /* About section photo composition. Image crops stay in CSS. */
 .about-aside{min-width:0}
