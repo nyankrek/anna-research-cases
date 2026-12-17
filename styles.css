@@ -146,10 +146,17 @@ body:not(.home-page) .case-facts dt{color:#DDAD8A}
 
 /* About section photo composition. Image crops stay in CSS. */
 .about-aside{min-width:0}
-.about-gallery{display:grid;grid-template-columns:1.04fr .96fr;grid-template-rows:210px 210px;gap:12px;width:min(100%,560px);margin-top:44px}
-.about-gallery img{display:block;width:100%;height:100%;object-fit:cover}
-.about-photo-portrait{grid-column:1;grid-row:1/3;object-position:50% 35%}
-.about-photo-workshop{grid-column:2;grid-row:1;object-position:52% 38%}
-.about-photo-detail{grid-column:2;grid-row:2;object-position:52% 36%}
+.about-gallery{position:relative;width:670px;max-width:none;height:390px;margin-top:56px}
+.about-gallery img{position:absolute;display:block;object-fit:cover}
+.about-photo-portrait{left:0;top:0;width:185px;height:280px;object-position:50% 35%}
+.about-photo-workshop{left:260px;top:95px;width:190px;height:155px;object-position:52% 38%}
+.about-photo-detail{left:495px;top:210px;width:170px;height:135px;object-position:52% 36%}
+@media(max-width:1200px){
+  .about-gallery{position:static;display:grid;grid-template-columns:1.04fr .96fr;grid-template-rows:210px 210px;gap:12px;width:min(100%,560px);height:auto;margin-top:44px}
+  .about-gallery img{position:static;width:100%;height:100%}
+  .about-photo-portrait{grid-column:1;grid-row:1/3}
+  .about-photo-workshop{grid-column:2;grid-row:1}
+  .about-photo-detail{grid-column:2;grid-row:2}
+}
 @media(max-width:720px){.about-gallery{max-width:510px;grid-template-rows:180px 180px;margin-top:26px}}
 @media(max-width:430px){.about-gallery{grid-template-rows:145px 145px;gap:8px}}
